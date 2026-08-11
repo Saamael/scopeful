@@ -1,0 +1,43 @@
+{
+  "name": "@scopeful/cli",
+  "version": "1.6.1",
+  "description": "Scopeful CLI — query the Scopeful pricing engine from the terminal. Interactive REPL with / commands, or one-shot JSON for agents. Requires SCOPEFUL_API_KEY for auth and usage tracking.",
+  "homepage": "https://www.scopeful.org",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "scopeful": "./cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saamael/scopeful.git",
+    "directory": "packages/cli"
+  },
+  "files": [
+    "cli.mjs",
+    "format.mjs",
+    "interactive.mjs",
+    "credentials.mjs",
+    "skill/"
+  ],
+  "scripts": {
+    "postinstall": "node cli.mjs postinstall"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "keywords": [
+    "scopeful",
+    "cli",
+    "ai",
+    "pricing",
+    "model-context-protocol",
+    "repl"
+  ]
+}

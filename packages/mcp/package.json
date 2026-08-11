@@ -1,0 +1,39 @@
+{
+  "name": "@scopeful/mcp",
+  "version": "1.6.1",
+  "description": "Scopeful MCP proxy — connects AI agents to the Scopeful pricing engine via STDIO. No npx, no mcp-remote, no path issues.",
+  "homepage": "https://www.scopeful.org",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "scopeful-mcp": "cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saamael/scopeful.git",
+    "directory": "packages/mcp"
+  },
+  "files": [
+    "cli.mjs",
+    "skill/"
+  ],
+  "scripts": {
+    "postinstall": "node cli.mjs postinstall"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "keywords": [
+    "scopeful",
+    "mcp",
+    "ai",
+    "pricing",
+    "model-context-protocol"
+  ]
+}
